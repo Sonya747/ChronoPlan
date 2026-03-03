@@ -1,0 +1,54 @@
+---
+name: frontend
+description: Rules for generating frontend code in this project
+---
+
+# Overview
+
+All generated code must follow the project architecture, stack constraints, and cross-platform requirements. Prioritize static export compatibility, offline-first behavior, and maintainable frontend structure.
+
+## 1. Framework
+
+- Use Next.js 15+ with App Router.
+- Ensure the project supports static export.
+- Avoid features that require a server runtime.
+- Prefer client components.
+
+## 2. Static Export
+
+- Code must be compatible with `output: 'export'`.
+- Do not introduce API routes.
+- Do not use server actions or server-side rendering
+
+
+## 3. Offline First
+
+- All core functionality must work without internet access.
+- Local data is the primary source of truth.
+- Avoid mandatory remote services.
+
+## 4. Cross Platform
+
+- Code must work in browsers and Tauri WebView.
+- Avoid Node.js-only APIs.
+- Avoid environment-specific runtime features.
+- Ensure future compatibility with mobile WebViews.
+
+## 5. Project Structure
+
+- Follow a clear modular structure.
+- Separate UI, logic, and data layers.
+- Reuse components where possible.
+
+## 7. UI Components
+
+- Prefer shadcn/ui components.
+- Maintain responsive layouts.
+- Keep adaptive layouts compatible with PC and mobile. Use Tailwind breakpoints when necessary.
+
+
+## 10. Code Quality
+
+- Use TypeScript.
+- Keep code readable and modular.
+- Avoid unnecessary dependencies.

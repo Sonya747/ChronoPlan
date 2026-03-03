@@ -61,7 +61,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 1. **静态导出配置**
    - 项目需要支持静态导出以兼容 Tauri，确保使用 `next export` 或 `output: 'export'` 配置
-   - 避免使用服务端特性（如 API Routes、Server Components 的数据获取等）
+   - **不要使用**服务端特性（如 API Routes、Server Components 的数据获取等）
 
 2. **IndexedDB 使用规范**
    - 使用 Dexie.js 进行数据库操作，保持 API 一致性
@@ -74,6 +74,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
    - 考虑未来迁移至移动端 WebView 的场景
 
 4. **样式开发**
-   - 使用 Tailwind CSS 工具类进行样式开发
    - 保持响应式设计，适配不同屏幕尺寸
    - 遵循 Tailwind 最佳实践，避免过度自定义
