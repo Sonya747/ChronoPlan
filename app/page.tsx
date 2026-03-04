@@ -1,5 +1,6 @@
 "use client";
-import MonthCalendar from "@/components/ui/calendar/month-calendar";
+
+import MonthCalendar from "@/components/calendar/month-calendar";
 
 export default function Home() {
   return (
